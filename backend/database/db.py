@@ -133,17 +133,17 @@ SAMPLE_DATA = """
 -- Default admin account  (password: Admin@123)
 INSERT OR IGNORE INTO users (name, email, password, role)
 VALUES ('System Admin', 'admin@indoormap.edu',
-        '$2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQyCgRkEJATEHXbzFB8tFf2Uy', 'admin');
+        '$2b$12$xlXcQZJbe4mNmM3NEQQho.zId1WOf6UKUKd59kR8k8lLCHOlLMaam', 'admin');
 
 -- Sample staff  (password: Staff@123)
 INSERT OR IGNORE INTO users (name, email, password, role)
 VALUES ('Dr. Priya Nair', 'priya@indoormap.edu',
-        '$2b$12$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uDa3H0Nka', 'staff');
+        '$2b$12$5VX8PASQgNuvJD7H7FvVeOBB3s0gX/6oBw6i029cfZmPnXJ3xwdle', 'staff');
 
 -- Sample student  (password: Student@123)
 INSERT OR IGNORE INTO users (name, email, password, role)
 VALUES ('Arjun Krishnan', 'arjun@indoormap.edu',
-        '$2b$12$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uDa3H0Nka', 'student');
+        '$2b$12$15PT5CnyufcRS6tL2u9GZOP3FU9fS.uXGCnlAvJ40CVsklsuWVst.', 'student');
 
 -- Main Academic Block
 INSERT OR IGNORE INTO buildings (name, code, description, address, total_floors, latitude, longitude)
@@ -237,7 +237,7 @@ def _seed_navigation(conn):
     f1 = cur.execute("SELECT id FROM floors WHERE building_id=? AND floor_number=1", (bid,)).fetchone()[0]
 
     rooms_gf = [
-        (gf, bid, 'G-001', 'Main Entrance',       'entrance',    None,        'General', 100, 80,  0,  30, 60, 40),
+        (gf, bid, 'G-001', 'Main Entrance',       'other',       None,        'General', 100, 80,  0,  30, 60, 40),
         (gf, bid, 'G-002', 'Reception',            'office',      None,        'Admin',   50,  200, 80, 30, 80, 50),
         (gf, bid, 'G-003', 'Principal Office',     'office',      None,        'Admin',   10,  300, 80, 110,80, 50),
         (gf, bid, 'G-004', 'Admin Block',          'office',      None,        'Admin',   20,  400, 80, 110,80, 50),

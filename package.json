@@ -1,0 +1,14 @@
+{
+  "name": "indoormap",
+  "version": "1.0.0",
+  "description": "University Campus Indoor Navigation System",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "install:frontend": "cd frontend && npm install"
+  },
+  "keywords": ["indoor-navigation", "campus", "react", "flask", "dijkstra", "astar"],
+  "author": "IndoorMap Project",
+  "license": "MIT"
+}
